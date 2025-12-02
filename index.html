@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> موقع شيفرة كود </title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">شيفرة كود</a>
+            </div>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#courses">الدورات</a></li>
+                    <li><a href="#portfolio">الأعمال</a></li>
+                    <li><a href="#contact">تواصل</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <section id="home" class="page-section hero-section">
+        <div class="container">
+            <h1>أطلق إمكانياتك التقنية مع شيفرة كود</h1>
+            <p>نقدم تدريباً احترافياً وخدمات تقنية متكاملة لمساعدتك على بناء مسيرة مهنية ناجحة في عالم البرمجة والتطوير.</p>
+            <button class="cta-button open-booking-modal" data-course="general">احجز دورتك الآن</button>
+        </div>
+    </section>
+    
+
+    <section id="courses" class="section page-section">
+        <div class="container">
+            <h2 class="section-title">دوراتنا التدريبية</h2>
+            <p class="section-description">اكتشف مسار حياتك المهنية القادم مع نخبة المدربين والمحتوى العملي المتخصص.</p>
+
+            <div class="courses-grid">
+                
+                <div class="card">
+                    <div class="card-header" style="background-color: #e0e7ff;">
+                        <img src="images/1.jpg" alt="أيقونة تطوير الواجهات" class="header-icon">
+                    </div>
+                    <div class="card-body">
+                        <h3>تطوير الواجهات (Front-End)</h3>
+                        <p>تعلم HTML, CSS, JavaScript و React من الصفر.</p>
+                        <div class="card-meta">
+                            <span>2 أشهر</span>
+                            <span> 200$</span>
+                        </div>
+                        <button class="btn-primary open-booking-modal" data-course="Front-End Development">احجز الآن</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header" style="background-color: #ffedd5;">
+                        <img src="images/2.webp" alt="أيقونة تطبيقات الموبايل" class="header-icon">
+                    </div>
+                    <div class="card-body">
+                        <h3>تطبيقات الموبايل (Flutter)</h3>
+                        <p>بناء تطبيقات تعمل على Android و iOS بكود واحد.</p>
+                        <div class="card-meta">
+                            <span> 3 أشهر</span>
+                            <span> 300$</span>
+                        </div>
+                        <button class="btn-primary open-booking-modal" data-course="Flutter Development">احجز الآن</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header" style="background-color: #dcfce7;">
+                        <img src="images/4.webp" alt="أيقونة بايثون" class="header-icon">
+                    </div>
+                    <div class="card-body">
+                        <h3>بايثون وتحليل البيانات</h3>
+                        <p>لعالم الذكاء الاصطناعي وتحليل البيانات.</p>
+                        <div class="card-meta">
+                            <span>  شهر</span>
+                            <span> 200$</span>
+                        </div>
+                        <button class="btn-primary open-booking-modal" data-course="Python Data">احجز الآن</button>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <section id="portfolio" class="page-section portfolio-section container">
+        <h2>أعمالنا ومشاريع عملائنا</h2>
+        <p class="section-description">نظرة على بعض الأعمال التي قمنا بتطويرها أو تدريب طلابنا عليها.</p>
+
+        <div class="portfolio-grid">
+            <img src="images/6.jpg" alt="نظام إدارة الموارد البشرية" class="portfolio-item">
+            <img src="images/7.png" alt="موقع تجارة إلكترونية متكامل" class="portfolio-item">
+            <img src="images/8.png" alt="تطبيق موبايل للخدمات اللوجستية" class="portfolio-item">
+            <img src="images/9.jpg" alt="لوحة تحكم للمحتوى الرقمي" class="portfolio-item">
+            <img src="images/10.png" alt="تصميم واجهة مستخدم لتطبيق مالي" class="portfolio-item">
+            <img src="images/5.jpg" alt="مشروع تخرج للطلاب" class="portfolio-item">
+        </div>
+    </section>
+    
+    
+    <section id="contact" class="page-section contact-section container">
+        <h2>تواصل معنا</h2>
+        <p class="section-description">إذا كانت لديك استفسارات، نرحب بالتواصل معنا عبر النموذج أو وسائل التواصل الاجتماعي.</p>
+
+        <div class="contact-layout">
+            <div class="contact-form-container">
+                <h3>أرسل رسالة مباشرة</h3>
+                <form id="contact-form">
+                    <input type="text" id="contact-name" placeholder="الاسم الكامل" required>
+                    <input type="email" id="contact-email" placeholder="البريد الإلكتروني" required>
+                    <textarea id="contact-message" rows="5" placeholder="نص الرسالة..." required></textarea>
+                    <button type="submit" class="cta-button">إرسال الرسالة</button>
+                </form>
+                <div id="contact-success-alert" class="alert success-hidden">
+                    ✅ تم استلام رسالتك! سيتم الرد عليك قريباً.
+                </div>
+            </div>
+
+            <div class="social-links-container">
+                <h3>تابعنا على:</h3>
+                <div class="social-links">
+                    <a href="#" target="_blank" class="social-icon" >  انستغرام</a>
+                    <a href="#" target="_blank" class="social-icon"> فيسبوك</a>
+                    <a href="#" target="_blank" class="social-icon"> لينكد إن</a>
+                    <a href="mailto:info@shaifracode.com" class="social-icon"> البريد الإلكتروني: info@shaifracode.com</a>
+                    <a href="tel:0599538485585" class="social-icon"> الهاتف: 0599538485585</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة © 2024 شيفرة كود</p>
+        </div>
+    </footer>
+
+    
+
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" id="close-booking-modal">&times;</span>
+            <h3>نموذج حجز دورة</h3>
+            <form id="booking-form">
+                <input type="text" id="name" placeholder="الاسم الكامل" required>
+                <input type="tel" id="phone" placeholder="رقم الجوال" required>
+                <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                <select id="course-select" required>
+                    <option value="" disabled selected>--- اختر الدورة ---</option>
+                    <option value="full_stack_web">تطوير الويب الكامل (Full Stack)</option>
+                    <option value="data_analysis">تحليل البيانات والذكاء الاصطناعي</option>
+                    <option value="mobile_flutter">تطبيقات الموبايل (Flutter)</option>
+                    <option value="ui_ux_design">تصميم واجهات المستخدم (UI/UX)</option>
+                    <option value="general">استفسار عام</option>
+                </select>
+                <button type="submit" class="cta-button">تأكيد الحجز</button>
+            </form>
+            <div id="success-alert" class="alert success-hidden">
+                ✅ تم تسجيل حجزك بنجاح! سنتواصل معك قريباً.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>
